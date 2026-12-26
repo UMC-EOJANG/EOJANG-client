@@ -4,7 +4,7 @@ language: ko-KR
 reviews:
   profile: chill
   auto_approvals:
-    enabled: false
+    enabled: true
   auto_review:
     enabled: true
     drafts: false
