@@ -14,7 +14,7 @@
 
 ## 🚀 시작하기
 
-Node.js 20.9 이상이 필요합니다. (CI는 22 버전 사용)
+Node.js 22 버전(22.18 이상)을 사용합니다. `node -v`로 확인해 주세요.
 
 ```bash
 git clone https://github.com/UMC-EOJANG/EOJANG-client.git
