@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EOJANG
 
-## Getting Started
+🔗 **배포 주소**: https://eojang-client.vercel.app
 
-First, run the development server:
+## 🛠️ 기술 스택
+
+| 분류      | 사용 기술               |
+| --------- | ----------------------- |
+| Framework | Next.js 16 (App Router) |
+| Language  | TypeScript              |
+| Styling   | vanilla-extract         |
+| Lint      | ESLint                  |
+| CI / CD   | GitHub Actions / Vercel |
+
+## 🚀 시작하기
+
+Node.js 20.9 이상이 필요합니다. (CI는 22 버전 사용)
 
 ```bash
+git clone https://github.com/UMC-EOJANG/EOJANG-client.git
+cd EOJANG-client
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000 에서 확인할 수 있습니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| 명령어          | 설명           |
+| --------------- | -------------- |
+| `npm run dev`   | 개발 서버 실행 |
+| `npm run build` | 빌드           |
+| `npm run lint`  | 코드 규칙 검사 |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🌿 브랜치 전략
 
-## Learn More
+| 브랜치          | 용도                           |
+| --------------- | ------------------------------ |
+| `main`          | 실제 배포                      |
+| `develop`       | 개발 내용을 모으는 기본 브랜치 |
+| `종류/작업내용` | 작업 브랜치 (예: `feat/login`) |
 
-To learn more about Next.js, take a look at the following resources:
+1. 이슈를 만들고 `develop`에서 작업 브랜치를 만듭니다.
+2. 작업 후 `develop`으로 PR을 올립니다.
+3. CI를 통과하고 1명 이상 승인을 받으면 **Squash and merge**로 합칩니다.
+4. 배포할 때는 `develop` → `main` PR을 **Merge commit**으로 합칩니다.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 커밋 규칙
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`종류: 작업 내용` 형식으로 적습니다. (예: `feat: 로그인 화면 구현`)
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| 종류       | 설명                     |
+| ---------- | ------------------------ |
+| `feat`     | 새 기능                  |
+| `fix`      | 버그 수정                |
+| `style`    | UI / 스타일              |
+| `refactor` | 동작 변경 없는 코드 개선 |
+| `chore`    | 설정, 패키지             |
+| `docs`     | 문서                     |
