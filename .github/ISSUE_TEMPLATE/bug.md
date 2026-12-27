@@ -2,7 +2,7 @@
 name: "🐛 버그"
 about: 버그를 제보합니다
 title: "[Fix] "
-labels: bug
+labels: fix
 ---
 
 ## 🐛 어떤 문제인가요?
