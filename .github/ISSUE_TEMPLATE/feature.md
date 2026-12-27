@@ -2,7 +2,7 @@
 name: "✨ 기능"
 about: 새 기능이나 작업을 등록합니다
 title: "[Feat] "
-labels: enhancement
+labels: feat
 ---
 
 ## 📌 작업 내용
