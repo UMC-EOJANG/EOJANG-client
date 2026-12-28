@@ -4,6 +4,7 @@ import {
   EmptyPostList,
   WritePostButton,
 } from "@/features/community/components";
+import * as styles from "./page.css";
 
 // TODO: API 연동 후 실제 게시글 데이터 적용
 const posts = [
@@ -44,7 +45,7 @@ const posts = [
 
 export default function CommunityPage() {
   return (
-    <main>
+    <main className={styles.container}>
       {/* 카테고리 필터 */}
       <CategoryFilter />
 
@@ -56,7 +57,9 @@ export default function CommunityPage() {
       )}
 
       {/* 글쓰기 버튼 */}
-      <WritePostButton />
+      <div className={styles.writeButtonArea}>
+        <WritePostButton />
+      </div>
     </main>
   );
 }
