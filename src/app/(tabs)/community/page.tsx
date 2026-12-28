@@ -1,6 +1,7 @@
 import {
   CategoryFilter,
   PostList,
+  EmptyPostList,
   WritePostButton,
 } from "@/features/community/components";
 
@@ -48,7 +49,11 @@ export default function CommunityPage() {
       <CategoryFilter />
 
       {/* 게시글 목록 */}
-      <PostList posts={posts} />
+      {posts.length > 0 ? (
+        <PostList posts={posts} />
+      ) : (
+        <EmptyPostList />
+      )}
 
       {/* 글쓰기 버튼 */}
       <WritePostButton />
