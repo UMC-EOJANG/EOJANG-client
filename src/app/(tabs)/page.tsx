@@ -4,6 +4,7 @@ import SpotConditionCard from "@/features/spot-condition/components/spot-conditi
 import AquariumCard from "@/features/aquarium/components/aquarium-card/AquariumCard";
 import MonthlyTripStats from "@/features/trip/components/monthly-trip-stats/MonthlyTripStats";
 import StartTripButton from "@/features/trip/components/start-trip-button/StartTripButton";
+import * as styles from "./page.css";
 
 export default function Home() {
   // TODO: API 연동 후 실제 출조 진행 여부 및 출조 기록 존재 여부 확인
@@ -11,7 +12,7 @@ export default function Home() {
   const hasTripHistory = true;
 
   return (
-    <main>
+    <main className={styles.container}>
       {/* 출조 진행 여부에 따른 상단 영역 */}
       {/* TODO: 사용자 정보 및 진행 중인 출조 정보 API 연동 */}
       {isTripActive ? (
