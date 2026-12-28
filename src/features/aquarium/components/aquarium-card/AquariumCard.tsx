@@ -1,19 +1,16 @@
 import Link from "next/link";
 import AquariumPreview from "../aquarium-preview/AquariumPreview";
 import CollectionProgressBar from "@/features/collection/components/collection-progress-bar/CollectionProgressBar";
-import MonthlyTripStats, { type MonthlyTripStatsProps } from "@/features/trip/components/monthly-trip-stats/MonthlyTripStats";
 import * as styles from "./AquariumCard.css";
 
 interface AquariumCardProps {
   collectedCount: number;
   totalCount: number;
-  monthlyStats: MonthlyTripStatsProps;
 }
 
 const AquariumCard = ({
   collectedCount,
   totalCount,
-  monthlyStats,
 }: AquariumCardProps) => {
   return (
     <section className={styles.container}>
@@ -33,9 +30,6 @@ const AquariumCard = ({
         collectedCount={collectedCount}
         totalCount={totalCount}
       />
-
-      {/* 이번 달 출조 통계 */}
-      <MonthlyTripStats {...monthlyStats} />
     </section>
   );
 };

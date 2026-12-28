@@ -2,10 +2,13 @@ import ActiveTripCard from "@/features/trip/components/active-trip-card/ActiveTr
 import UserGreeting from "@/features/user/components/user-greeting/UserGreeting";
 import SpotConditionCard from "@/features/spot-condition/components/spot-condition-card/SpotConditionCard";
 import AquariumCard from "@/features/aquarium/components/aquarium-card/AquariumCard";
+import MonthlyTripStats from "@/features/trip/components/monthly-trip-stats/MonthlyTripStats";
+import StartTripButton from "@/features/trip/components/start-trip-button/StartTripButton";
 
 export default function Home() {
-  // TODO: API 연동 후 실제 출조 진행 여부 확인
+  // TODO: API 연동 후 실제 출조 진행 여부 및 출조 기록 존재 여부 확인
   const isTripActive = false;
+  const hasTripHistory = true;
 
   return (
     <main>
@@ -25,19 +28,27 @@ export default function Home() {
       <SpotConditionCard />
 
       {/* 나의 어항 */}
-      {/* TODO: 도감 수집 현황 및 출조 통계 API 연동 */}
+      {/* TODO: 도감 수집 현황 API 연동 */}
       <AquariumCard
-        collectedCount={12}
+        collectedCount={hasTripHistory ? 12 : 0}
         totalCount={55}
-        monthlyStats={{
-          tripCount: 4,
-          catchCount: 17,
-          largestFish: {
+      />
+
+      {/* 이번 달 출조 통계 */}
+      {/* TODO: 출조 통계 API 연동 */}
+      {hasTripHistory && (
+        <MonthlyTripStats
+          tripCount={4}
+          catchCount={17}
+          largestFish={{
             name: "우럭",
             length: 32.5,
-          },
-        }}
-      />
+          }}
+        />
+      )}
+
+      {/* 출조 시작하기 버튼 */}
+      {!hasTripHistory && !isTripActive && <StartTripButton />}
     </main>
   );
 }
