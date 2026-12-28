@@ -2,13 +2,19 @@ import * as styles from "./CategoryChip.css";
 
 interface CategoryChipProps {
   label: string;
-  isSelected: boolean;
+  isSelected?: boolean;
+  as?: "button" | "span";
 }
 
 const CategoryChip = ({
   label,
-  isSelected,
+  isSelected = false,
+  as = "button",
 }: CategoryChipProps) => {
+  if (as === "span") {
+    return <span className={styles.chip}>{label}</span>;
+  }
+
   return (
     <button
       type="button"
