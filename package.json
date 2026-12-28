@@ -20,6 +20,7 @@
     "zustand": "^5.1.1"
   },
   "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
     "@tanstack/react-query-devtools": "^5.108.10",
     "@types/node": "^20",
     "@types/react": "^19",
