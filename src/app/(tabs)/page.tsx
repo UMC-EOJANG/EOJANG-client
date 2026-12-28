@@ -1,13 +1,25 @@
+import ActiveTripCard from "@/features/trip/components/active-trip-card/ActiveTripCard";
 import UserGreeting from "@/features/user/components/user-greeting/UserGreeting";
 import SpotConditionCard from "@/features/spot-condition/components/spot-condition-card/SpotConditionCard";
 import AquariumCard from "@/features/aquarium/components/aquarium-card/AquariumCard";
 
 export default function Home() {
+  // TODO: API 연동 후 실제 출조 진행 여부 확인
+  const isTripActive = false;
+
   return (
     <main>
-      {/* 사용자 인사말 */}
-      {/* TODO: 사용자 정보 API 연동 후 닉네임 전달 */}
-      <UserGreeting nickname="물멍러" />
+      {/* 출조 진행 여부에 따른 상단 영역 */}
+      {/* TODO: 사용자 정보 및 진행 중인 출조 정보 API 연동 */}
+      {isTripActive ? (
+        <ActiveTripCard
+          location="인천 영종도 을왕리"
+          elapsedTime="2시간 12분"
+          catchCount={3}
+        />
+      ) : (
+        <UserGreeting nickname="물멍러" />
+      )}
 
       {/* 낚시터 컨디션 카드 */}
       <SpotConditionCard />
