@@ -8,7 +8,7 @@ import { SpotConditionCard } from "@/features/spot-condition/components";
 import { AquariumCard } from "@/features/aquarium/components";
 import * as styles from "./page.css";
 
-export default function Home() {
+export default function HomePage() {
   // TODO: API 연동 후 실제 출조 진행 여부 및 출조 기록 존재 여부 확인
   const isTripActive = false;
   const hasTripHistory = true;
