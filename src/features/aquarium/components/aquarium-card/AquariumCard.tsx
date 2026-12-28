@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { RightIcon } from "@/assets/icons";
 import AquariumPreview from "../aquarium-preview/AquariumPreview";
-import CollectionProgressBar from "@/features/collection/components/collection-progress-bar/CollectionProgressBar";
+import { CollectionProgressBar } from "@/features/collection/components";
 import * as styles from "./AquariumCard.css";
 
 interface AquariumCardProps {

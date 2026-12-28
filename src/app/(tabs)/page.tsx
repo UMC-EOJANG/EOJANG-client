@@ -1,9 +1,11 @@
-import ActiveTripCard from "@/features/trip/components/active-trip-card/ActiveTripCard";
-import UserGreeting from "@/features/user/components/user-greeting/UserGreeting";
-import SpotConditionCard from "@/features/spot-condition/components/spot-condition-card/SpotConditionCard";
-import AquariumCard from "@/features/aquarium/components/aquarium-card/AquariumCard";
-import MonthlyTripStats from "@/features/trip/components/monthly-trip-stats/MonthlyTripStats";
-import StartTripButton from "@/features/trip/components/start-trip-button/StartTripButton";
+import {
+  ActiveTripCard,
+  MonthlyTripStats,
+  StartTripButton,
+} from "@/features/trip/components";
+import { UserGreeting } from "@/features/user/components";
+import { SpotConditionCard } from "@/features/spot-condition/components";
+import { AquariumCard } from "@/features/aquarium/components";
 import * as styles from "./page.css";
 
 export default function Home() {
