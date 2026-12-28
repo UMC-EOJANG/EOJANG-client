@@ -1,4 +1,8 @@
-import { CategoryFilter, PostList } from "@/features/community/components";
+import {
+  CategoryFilter,
+  PostList,
+  WritePostButton,
+} from "@/features/community/components";
 
 // TODO: API 연동 후 실제 게시글 데이터 적용
 const posts = [
@@ -45,6 +49,9 @@ export default function CommunityPage() {
 
       {/* 게시글 목록 */}
       <PostList posts={posts} />
+
+      {/* 글쓰기 버튼 */}
+      <WritePostButton />
     </main>
   );
 }
