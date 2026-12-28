@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { RightIcon } from "@/assets/icons";
 import AquariumPreview from "../aquarium-preview/AquariumPreview";
 import CollectionProgressBar from "@/features/collection/components/collection-progress-bar/CollectionProgressBar";
 import * as styles from "./AquariumCard.css";
@@ -18,7 +19,8 @@ const AquariumCard = ({
         <p className={styles.title}>나의 어항</p>
 
         <Link href="/collection" className={styles.collectionLink}>
-          도감 {collectedCount} / {totalCount}종 &gt;
+          도감 {collectedCount} / {totalCount}종
+          <RightIcon className={styles.arrowIcon} aria-hidden="true" />
         </Link>
       </div>
 

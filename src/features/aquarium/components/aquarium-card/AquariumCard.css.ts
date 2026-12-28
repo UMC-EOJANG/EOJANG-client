@@ -31,8 +31,16 @@ export const title = style({
 });
 
 export const collectionLink = style({
+  display: "flex",
+  alignItems: "center",
+
   color: "#6E6E6E",
   fontSize: "12px",
   fontWeight: 400,
   lineHeight: "140%",
+});
+
+export const arrowIcon = style({
+  width: "12px",
+  height: "12px",
 });

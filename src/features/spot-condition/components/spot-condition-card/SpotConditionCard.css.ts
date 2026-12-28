@@ -53,8 +53,6 @@ export const description = style({
 });
 
 export const arrowIcon = style({
-  width: "8px",
-  height: "20px",
-
-  background: "#6E6E6E",
+  width: "12px",
+  height: "12px",
 });

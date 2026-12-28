@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { RightIcon } from "@/assets/icons";
 import * as styles from "./SpotConditionCard.css";
 
 const SpotConditionCard = () => {
@@ -14,8 +15,7 @@ const SpotConditionCard = () => {
         </p>
       </div>
 
-      {/* TODO: 디자인 확정 후 오른쪽 화살표 아이콘 적용 */}
-      <span className={styles.arrowIcon} />
+      <RightIcon className={styles.arrowIcon} aria-hidden="true" />
     </Link>
   );
 };
