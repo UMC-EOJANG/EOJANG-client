@@ -1,5 +1,5 @@
-import TripStatItem from "./TripStatItem";
 import * as styles from "./MonthlyTripStats.css";
+import TripStatItem from "./TripStatItem";
 
 export interface MonthlyTripStatsProps {
   tripCount: number;
@@ -23,8 +23,10 @@ const MonthlyTripStats = ({
         label="최대어"
         value={
           largestFish
-            ? `${largestFish.name} ${largestFish.length}cm` : "기록 없음"
-        } />
+            ? `${largestFish.name} ${largestFish.length}cm`
+            : "기록 없음"
+        }
+      />
     </div>
   );
 };

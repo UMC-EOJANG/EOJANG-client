@@ -1,7 +1,9 @@
 import Link from "next/link";
+
 import { RightIcon } from "@/assets/icons";
-import AquariumPreview from "../aquarium-preview/AquariumPreview";
 import { CollectionProgressBar } from "@/features/collection/components";
+
+import AquariumPreview from "../aquarium-preview/AquariumPreview";
 import * as styles from "./AquariumCard.css";
 
 interface AquariumCardProps {
@@ -9,10 +11,7 @@ interface AquariumCardProps {
   totalCount: number;
 }
 
-const AquariumCard = ({
-  collectedCount,
-  totalCount,
-}: AquariumCardProps) => {
+const AquariumCard = ({ collectedCount, totalCount }: AquariumCardProps) => {
   return (
     <section className={styles.container}>
       <div className={styles.header}>

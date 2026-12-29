@@ -1,11 +1,12 @@
+import { AquariumCard } from "@/features/aquarium/components";
+import { SpotConditionCard } from "@/features/spot-condition/components";
 import {
   ActiveTripCard,
   MonthlyTripStats,
   StartTripButton,
 } from "@/features/trip/components";
 import { UserGreeting } from "@/features/user/components";
-import { SpotConditionCard } from "@/features/spot-condition/components";
-import { AquariumCard } from "@/features/aquarium/components";
+
 import * as styles from "./page.css";
 
 export default function HomePage() {
@@ -32,10 +33,7 @@ export default function HomePage() {
 
       {/* 나의 어항 */}
       {/* TODO: 도감 수집 현황 API 연동 */}
-      <AquariumCard
-        collectedCount={hasTripHistory ? 12 : 0}
-        totalCount={55}
-      />
+      <AquariumCard collectedCount={hasTripHistory ? 12 : 0} totalCount={55} />
 
       {/* 이번 달 출조 통계 */}
       {/* TODO: 출조 통계 API 연동 */}

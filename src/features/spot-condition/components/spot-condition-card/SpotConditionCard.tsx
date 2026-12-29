@@ -1,5 +1,7 @@
 import Link from "next/link";
+
 import { RightIcon } from "@/assets/icons";
+
 import * as styles from "./SpotConditionCard.css";
 
 const SpotConditionCard = () => {

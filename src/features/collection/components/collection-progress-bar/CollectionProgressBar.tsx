@@ -9,16 +9,11 @@ const CollectionProgressBar = ({
   collectedCount,
   totalCount,
 }: CollectionProgressBarProps) => {
-  const progress = totalCount > 0
-    ? (collectedCount / totalCount) * 100
-    : 0;
+  const progress = totalCount > 0 ? (collectedCount / totalCount) * 100 : 0;
 
   return (
     <div className={styles.container}>
-      <div
-        className={styles.progress}
-        style={{ width: `${progress}%` }}
-      />
+      <div className={styles.progress} style={{ width: `${progress}%` }} />
     </div>
   );
 };
