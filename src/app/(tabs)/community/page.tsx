@@ -4,10 +4,11 @@ import {
   EmptyPostList,
   WritePostButton,
 } from "@/features/community/components";
+import type { PostCardProps } from "@/features/community/components/post-card/PostCard";
 import * as styles from "./page.css";
 
 // TODO: API 연동 후 실제 게시글 데이터 적용
-const posts = [
+const posts: PostCardProps[] = [
   {
     postId: 1,
     category: "조황 공유",

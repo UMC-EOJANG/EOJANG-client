@@ -1,10 +1,11 @@
 import Link from "next/link";
+import type { PostCategory } from "@/features/community/constants";
 import CategoryChip from "../category-chip/CategoryChip";
 import * as styles from "./PostCard.css";
 
 export interface PostCardProps {
   postId: number;
-  category: string;
+  category: PostCategory;
   title: string;
   content: string;
   nickname: string;
