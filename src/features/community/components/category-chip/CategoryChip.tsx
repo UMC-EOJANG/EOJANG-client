@@ -1,3 +1,5 @@
+"use client";
+
 import * as styles from "./CategoryChip.css";
 
 interface CategoryChipProps {
@@ -20,6 +22,12 @@ const CategoryChip = ({
       type="button"
       aria-pressed={isSelected}
       className={isSelected ? styles.selected : styles.chip}
+      onFocus={(e) =>
+        e.currentTarget.scrollIntoView({
+          inline: "nearest",
+          block: "nearest",
+        })
+      }
     >
       {label}
     </button>
