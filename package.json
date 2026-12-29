@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "sort": "F=$(git ls-files -m -o --exclude-standard -- '*.ts' '*.tsx' | xargs ls 2>/dev/null); if [ -n \"$F\" ]; then eslint --fix --fix-type layout $F && prettier --write $F; fi",
+    "sort": "F=$(git diff --name-only --diff-filter=d HEAD -- '*.ts' '*.tsx'); [ -z \"$F\" ] || (eslint --fix --fix-type layout $F && prettier --write $F)",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
