@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "sort": "F=$({ git diff --name-only --diff-filter=d HEAD -- '*.ts' '*.tsx'; git ls-files -o --exclude-standard -- '*.ts' '*.tsx'; }); [ -z \"$F\" ] || (set -f; eslint --fix --fix-type layout $F && prettier --write $F)",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
@@ -29,6 +30,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
     "prettier": "^3.10.3",
     "typescript": "^5"
   }
