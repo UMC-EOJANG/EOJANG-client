@@ -1,5 +1,7 @@
 import Link from "next/link";
+
 import type { PostCategory } from "@/features/community/constants";
+
 import CategoryChip from "../category-chip/CategoryChip";
 import * as styles from "./PostCard.css";
 
@@ -38,14 +40,14 @@ const PostCard = ({
 
         {/* 게시글 썸네일 */}
         {/* TODO: API 연동 후 게시글 이미지 적용 */}
-        {hasImage && (
-          <div className={styles.thumbnail}></div>
-        )}
+        {hasImage && <div className={styles.thumbnail}></div>}
       </div>
 
       {/* 게시글 정보 */}
       <div className={styles.postInfo}>
-        <span>{nickname} · Lv.{level} · {createdAt}</span>
+        <span>
+          {nickname} · Lv.{level} · {createdAt}
+        </span>
         <span>댓글 {commentCount}</span>
       </div>
 

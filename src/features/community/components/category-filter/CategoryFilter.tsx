@@ -1,4 +1,5 @@
 import { CATEGORY_FILTERS } from "@/features/community/constants";
+
 import CategoryChip from "../category-chip/CategoryChip";
 import * as styles from "./CategoryFilter.css";
 

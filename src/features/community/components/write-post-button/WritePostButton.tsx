@@ -1,4 +1,5 @@
 import Link from "next/link";
+
 import * as styles from "./WritePostButton.css";
 
 const WritePostButton = () => {

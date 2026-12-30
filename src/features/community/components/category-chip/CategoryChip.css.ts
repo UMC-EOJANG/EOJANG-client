@@ -23,5 +23,5 @@ export const selected = style([
     border: "none",
     background: "#2B2B2B",
     color: "#FFF",
-  }
+  },
 ]);

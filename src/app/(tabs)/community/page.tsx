@@ -1,10 +1,11 @@
 import {
   CategoryFilter,
-  PostList,
   EmptyPostList,
+  PostList,
   WritePostButton,
 } from "@/features/community/components";
 import type { PostCardProps } from "@/features/community/components/post-card/PostCard";
+
 import * as styles from "./page.css";
 
 // TODO: API 연동 후 실제 게시글 데이터 적용
@@ -13,7 +14,8 @@ const posts: PostCardProps[] = [
     postId: 1,
     category: "조황 공유",
     title: "오늘 을왕리 우럭 대박났어요",
-    content: "오후 들물 타이밍에 연속 입질 왔어요. 채비는 바닥 공략용으로 사용했습니다.",
+    content:
+      "오후 들물 타이밍에 연속 입질 왔어요. 채비는 바닥 공략용으로 사용했습니다.",
     nickname: "물멍러",
     level: 3,
     createdAt: "10분 전",
@@ -51,11 +53,7 @@ export default function CommunityPage() {
       <CategoryFilter />
 
       {/* 게시글 목록 */}
-      {posts.length > 0 ? (
-        <PostList posts={posts} />
-      ) : (
-        <EmptyPostList />
-      )}
+      {posts.length > 0 ? <PostList posts={posts} /> : <EmptyPostList />}
 
       {/* 글쓰기 버튼 */}
       <div className={styles.writeButtonArea}>
