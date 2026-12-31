@@ -27,6 +27,7 @@ export const container = style({
   maxWidth: "var(--app-max-width)",
   maxHeight: "90dvh",
   margin: "0 auto",
+  outline: "none",
   borderRadius: "16px 16px 0 0",
   backgroundColor: color.white,
 });
