@@ -51,8 +51,3 @@ export const description = style({
   fontWeight: 400,
   lineHeight: "140%",
 });
-
-export const arrowIcon = style({
-  width: "12px",
-  height: "12px",
-});

@@ -17,7 +17,7 @@ const SpotConditionCard = () => {
         </p>
       </div>
 
-      <RightIcon className={styles.arrowIcon} aria-hidden="true" />
+      <RightIcon aria-hidden="true" />
     </Link>
   );
 };

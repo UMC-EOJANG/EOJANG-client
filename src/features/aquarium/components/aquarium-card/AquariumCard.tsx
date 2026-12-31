@@ -19,7 +19,7 @@ const AquariumCard = ({ collectedCount, totalCount }: AquariumCardProps) => {
 
         <Link href="/collection" className={styles.collectionLink}>
           도감 {collectedCount} / {totalCount}종
-          <RightIcon className={styles.arrowIcon} aria-hidden="true" />
+          <RightIcon aria-hidden="true" />
         </Link>
       </div>
 
