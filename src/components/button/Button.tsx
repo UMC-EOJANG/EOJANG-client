@@ -16,13 +16,14 @@ type ButtonAsLink = BaseProps &
 
 type ButtonProps = ButtonAsButton | ButtonAsLink;
 
-const Button = ({ variant, size, ...props }: ButtonProps) => {
-  const className = styles.button({ variant, size });
+const Button = ({ variant, size, className, ...props }: ButtonProps) => {
+  const base = styles.button({ variant, size });
+  const merged = className ? `${base} ${className}` : base; // 넘겨받은 className은 덮어쓰지 않고 합침
 
   if (props.href !== undefined) {
-    return <Link className={className} {...props} />;
+    return <Link className={merged} {...props} />;
   }
-  return <button type="button" className={className} {...props} />;
+  return <button type="button" className={merged} {...props} />;
 };
 
 export default Button;
