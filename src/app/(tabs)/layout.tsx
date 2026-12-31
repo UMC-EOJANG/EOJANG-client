@@ -1,6 +1,21 @@
-import type { ReactNode } from "react";
+import { ReactNode } from "react";
 
-// TODO: AppHeader, BottomNav
-export default function MainLayout({ children }: { children: ReactNode }) {
-  return <>{children}</>;
+import { BottomTabBar } from "@/components";
+
+import * as styles from "./layout.css";
+
+interface TabLayoutProps {
+  children: ReactNode;
 }
+
+const TabLayout = ({ children }: TabLayoutProps) => {
+  return (
+    <>
+      {children}
+      <div className={styles.tabBarSpacer} />
+      <BottomTabBar />
+    </>
+  );
+};
+
+export default TabLayout;
