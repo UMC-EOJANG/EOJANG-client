@@ -19,6 +19,8 @@ interface ModalProps {
   secondaryText?: string; // 왼쪽 버튼 (secondary)
   onPrimary?: () => void; // 오른쪽 버튼 동작. 없으면 onClose
   onSecondary?: () => void; // 왼쪽 버튼 동작. 없으면 onClose
+  primaryDisabled?: boolean; // 오른쪽 버튼 비활성화 (중복 요청 방지)
+  secondaryDisabled?: boolean; // 왼쪽 버튼 비활성화
 }
 
 const Modal = ({
@@ -34,6 +36,8 @@ const Modal = ({
   secondaryText = "취소",
   onPrimary,
   onSecondary,
+  primaryDisabled,
+  secondaryDisabled,
 }: ModalProps) => {
   const opener = useRef<HTMLElement | null>(null); // 모달을 연 요소
 
@@ -66,6 +70,7 @@ const Modal = ({
                 variant="secondary"
                 size="medium"
                 onClick={onSecondary ?? onClose}
+                disabled={secondaryDisabled}
               >
                 {secondaryText}
               </Button>
@@ -74,6 +79,7 @@ const Modal = ({
               variant={danger ? "red" : "primary"}
               size="medium"
               onClick={onPrimary ?? onClose}
+              disabled={primaryDisabled}
             >
               {primaryText}
             </Button>
