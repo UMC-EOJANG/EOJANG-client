@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     rules: {
       // .svg를 import하면 React 컴포넌트로 사용
       "*.svg": {
-        loaders: [{ loader: "@svgr/webpack", options: { icon: true } }],
+        loaders: [{ loader: "@svgr/webpack" }],
         as: "*.js",
       },
     },
