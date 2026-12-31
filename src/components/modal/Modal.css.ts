@@ -25,6 +25,7 @@ export const container = style({
   flexDirection: "column",
   alignItems: "center",
   width: "calc(min(100%, var(--app-max-width)) - 48px)", // 프레임 폭 - 좌우 여백 24씩
+  maxHeight: "calc(100dvh - 48px)", // 위아래 여백 24씩, 넘치면 content만 스크롤
   padding: "28px 24px 24px",
   borderRadius: 16,
   backgroundColor: color.white,
@@ -53,6 +54,8 @@ export const description = style({
 
 export const content = style({
   width: "100%",
+  minHeight: 0,
+  overflowY: "auto",
   marginTop: 16,
 });
 
