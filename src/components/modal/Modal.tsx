@@ -1,7 +1,7 @@
 "use client";
 
 import { Dialog } from "radix-ui";
-import { ReactNode } from "react";
+import { ReactNode, useRef } from "react";
 
 import Button from "../button/Button";
 import * as styles from "./Modal.css";
@@ -35,12 +35,21 @@ const Modal = ({
   onPrimary,
   onSecondary,
 }: ModalProps) => {
+  const opener = useRef<HTMLElement | null>(null); // 모달을 연 요소
+
   return (
     <Dialog.Root open={open} onOpenChange={(next) => !next && onClose()}>
       <Dialog.Portal>
         <Dialog.Overlay className={styles.overlay} />
         <Dialog.Content
           className={styles.container}
+          onOpenAutoFocus={() => {
+            opener.current = document.activeElement as HTMLElement; // 포커스가 이동하기 전에 저장
+          }}
+          onCloseAutoFocus={(e) => {
+            e.preventDefault();
+            if (opener.current?.isConnected) opener.current.focus(); // Trigger가 없어서 직접 복원
+          }}
           {...(description ? {} : { "aria-describedby": undefined })}
         >
           {media && <div className={styles.media}>{media}</div>}
