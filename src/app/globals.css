@@ -1,6 +1,10 @@
+:root {
+  --app-max-width: 390px;
+}
+
 html {
   height: 100%;
-  background: var(--color-white);
+  background: var(--color-bluegray-10);
 }
 
 html,
@@ -11,15 +15,21 @@ body {
 
 body {
   min-height: 100%;
-  max-width: 390px;
+  max-width: var(--app-max-width);
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   color: var(--color-black-100);
-  background: var(--color-bluegray-5);
+  background: var(--color-white);
   font-family: var(--font-noto-sans-kr), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Radix 모달 스크롤 잠금이 body margin을 padding으로 옮겨 레이아웃이 깨지는 것 방지 */
+html body[data-scroll-locked] {
+  margin: 0 auto !important;
+  padding: 0 !important;
 }
 
 * {
@@ -31,4 +41,12 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+}
+
+button {
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
 }
