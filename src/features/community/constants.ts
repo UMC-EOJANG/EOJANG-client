@@ -8,3 +8,4 @@ export const POST_CATEGORIES = [
 export const CATEGORY_FILTERS = ["전체", ...POST_CATEGORIES] as const;
 
 export type PostCategory = (typeof POST_CATEGORIES)[number];
+export type CategoryFilterValue = (typeof CATEGORY_FILTERS)[number];

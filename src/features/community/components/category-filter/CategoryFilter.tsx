@@ -1,15 +1,20 @@
-"use client";
-
-import { useState } from "react";
-
 import { Chip } from "@/components";
-import { CATEGORY_FILTERS } from "@/features/community/constants";
+import {
+  CATEGORY_FILTERS,
+  type CategoryFilterValue,
+} from "@/features/community/constants";
 
 import * as styles from "./CategoryFilter.css";
 
-const CategoryFilter = () => {
-  const [selectedCategory, setSelectedCategory] = useState("전체");
+interface CategoryFilterProps {
+  selectedCategory: CategoryFilterValue;
+  onCategoryChange: (category: CategoryFilterValue) => void;
+}
 
+const CategoryFilter = ({
+  selectedCategory,
+  onCategoryChange,
+}: CategoryFilterProps) => {
   return (
     <div className={styles.container}>
       {CATEGORY_FILTERS.map((category) => (
@@ -17,7 +22,7 @@ const CategoryFilter = () => {
           key={category}
           label={category}
           isSelected={category === selectedCategory}
-          onClick={() => setSelectedCategory(category)}
+          onClick={() => onCategoryChange(category)}
         />
       ))}
     </div>
