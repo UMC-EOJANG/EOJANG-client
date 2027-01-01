@@ -7,4 +7,6 @@ export const container = style({
   alignSelf: "stretch",
   overflowX: "auto",
   scrollbarWidth: "none",
+  marginInline: "-20px",
+  paddingInline: "20px",
 });

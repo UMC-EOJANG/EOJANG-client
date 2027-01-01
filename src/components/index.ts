@@ -5,3 +5,4 @@ export { default as Modal } from "./modal/Modal";
 export { default as BottomSheet } from "./bottom-sheet/BottomSheet";
 export { default as InfoGroup } from "./info-group/InfoGroup";
 export { default as ProgressBar } from "./progress-bar/ProgressBar";
+export { default as Chip } from "./chip/Chip";
