@@ -1,10 +1,7 @@
+import { InfoGroup } from "@/components";
 import { AquariumCard } from "@/features/aquarium/components";
 import { SpotConditionCard } from "@/features/spot-condition/components";
-import {
-  ActiveTripCard,
-  MonthlyTripStats,
-  StartTripButton,
-} from "@/features/trip/components";
+import { ActiveTripCard, StartTripButton } from "@/features/trip/components";
 import { UserGreeting } from "@/features/user/components";
 
 import * as styles from "./page.css";
@@ -38,13 +35,12 @@ export default function HomePage() {
       {/* 이번 달 출조 통계 */}
       {/* TODO: 출조 통계 API 연동 */}
       {hasTripHistory && (
-        <MonthlyTripStats
-          tripCount={4}
-          catchCount={17}
-          largestFish={{
-            name: "우럭",
-            length: 32.5,
-          }}
+        <InfoGroup
+          items={[
+            { label: "이번 달 출조", value: "4회" },
+            { label: "조과", value: "17마리" },
+            { label: "최대어", value: "우럭 32.5cm" },
+          ]}
         />
       )}
 

@@ -1,11 +1,11 @@
-import * as styles from "./TripStatItem.css";
+import * as styles from "./InfoItem.css";
 
-interface TripStatItemProps {
+interface InfoItemProps {
   label: string;
   value: string;
 }
 
-const TripStatItem = ({ label, value }: TripStatItemProps) => {
+const InfoItem = ({ label, value }: InfoItemProps) => {
   return (
     <div className={styles.container}>
       <p className={styles.label}>{label}</p>
@@ -14,4 +14,4 @@ const TripStatItem = ({ label, value }: TripStatItemProps) => {
   );
 };
 
-export default TripStatItem;
+export default InfoItem;
