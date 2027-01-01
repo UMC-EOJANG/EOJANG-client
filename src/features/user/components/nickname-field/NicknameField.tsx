@@ -16,6 +16,7 @@ const NicknameField = ({ registration, error }: NicknameFieldProps) => {
         className={styles.input}
         placeholder="2~10자의 한글, 영문, 숫자만 사용할 수 있어요"
         aria-label="닉네임"
+        aria-required="true"
         aria-invalid={!!error}
         {...registration}
       />
