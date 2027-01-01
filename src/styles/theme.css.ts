@@ -46,8 +46,8 @@ const values = {
       40: "#808c9b",
     },
     other: {
-      green: "#5da575",
-      red: "#d65853",
+      green: "#3fa771",
+      red: "#e74d4d",
     },
   },
   space: {
