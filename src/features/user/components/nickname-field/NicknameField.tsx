@@ -1,5 +1,7 @@
 import { FieldError, UseFormRegisterReturn } from "react-hook-form";
 
+import { NICKNAME_FORMAT_MESSAGE } from "@/features/user/schemas/nickname";
+
 import * as styles from "./NicknameField.css";
 
 interface NicknameFieldProps {
@@ -14,7 +16,7 @@ const NicknameField = ({ registration, error }: NicknameFieldProps) => {
         id="nickname"
         type="text"
         className={styles.input}
-        placeholder="2~10자의 한글, 영문, 숫자만 사용할 수 있어요"
+        placeholder={NICKNAME_FORMAT_MESSAGE}
         aria-label="닉네임"
         aria-required="true"
         aria-invalid={!!error}
