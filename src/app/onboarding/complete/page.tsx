@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 
-import { CatSuccessIcon } from "@/assets/images";
+import { catSuccessImage } from "@/assets/images";
 import { Button } from "@/components";
 
 import * as styles from "./page.css";
@@ -13,7 +14,13 @@ const CompletePage = () => {
       </Link>
 
       <section className={styles.content}>
-        <CatSuccessIcon />
+        <Image
+          src={catSuccessImage}
+          alt=""
+          width={130}
+          height={175}
+          unoptimized
+        />
         <h1 className={styles.title}>
           {/* TODO: 서버에서 가져오는 값으로 닉네임 교체 */}
           <strong className={styles.nickname}>닉네임</strong>님의 어장이
