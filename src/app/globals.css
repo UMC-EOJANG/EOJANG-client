@@ -38,9 +38,14 @@ html body[data-scroll-locked] {
   margin: 0;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
 }
 
 button {
@@ -49,4 +54,13 @@ button {
   font: inherit;
   color: inherit;
   cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }

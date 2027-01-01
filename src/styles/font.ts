@@ -22,12 +22,7 @@ export const font = {
   body: {
     m20: { fontSize: "20px", fontWeight: MEDIUM, lineHeight: "140%" },
     m16: { fontSize: "16px", fontWeight: MEDIUM, lineHeight: "24px" },
-    r16: {
-      fontSize: "16px",
-      fontWeight: REGULAR,
-      lineHeight: "140%",
-      letterSpacing: "-0.01em",
-    },
+    r16: { fontSize: "16px", fontWeight: REGULAR, lineHeight: "24px" },
     r14: { fontSize: "14px", fontWeight: REGULAR, lineHeight: "21px" },
     m12: { fontSize: "12px", fontWeight: MEDIUM, lineHeight: "18px" },
   },
