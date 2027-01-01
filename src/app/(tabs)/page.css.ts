@@ -7,4 +7,5 @@ export const container = style({
   padding: "12px 20px 16px",
   flexDirection: "column",
   gap: "16px",
+  flex: "1 0 0",
 });
