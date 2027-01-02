@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 
+import { FeedbackState } from "@/components";
 import type { CategoryFilterValue } from "@/features/community/constants";
 
 import CategoryFilter from "../category-filter/CategoryFilter";
-import EmptyPostList from "../empty-post-list/EmptyPostList";
 import type { PostCardProps } from "../post-card/PostCard";
 import PostList from "../post-list/PostList";
 import WritePostButton from "../write-post-button/WritePostButton";
@@ -37,7 +37,11 @@ const CommunityFeed = ({ posts }: CommunityFeedProps) => {
       {filteredPosts.length > 0 ? (
         <PostList posts={filteredPosts} />
       ) : (
-        <EmptyPostList />
+        <FeedbackState
+          image={<div className={styles.mascot} aria-hidden="true" />}
+          title="첫 글을 남겨 보세요!"
+          description="조황 공유, 어종 질문, 동행 모집 무엇이든 좋아요."
+        />
       )}
 
       {/* 글쓰기 버튼 */}

@@ -1,5 +1,8 @@
 import { style } from "@vanilla-extract/css";
 
+import { font } from "@/styles/font";
+import { color } from "@/styles/theme.css";
+
 // TODO: 디자인 확정 후 디자인 토큰 및 세부 스타일 적용
 
 export const container = style({
@@ -12,30 +15,17 @@ export const container = style({
   alignSelf: "stretch",
 
   textAlign: "center",
-  lineHeight: 1.4,
-});
-
-export const mascot = style({
-  width: "120px",
-  height: "120px",
-  flexShrink: 0,
-
-  borderRadius: "50%",
-  background: "#EDEDED",
 });
 
 export const title = style({
   alignSelf: "stretch",
 
-  color: "#1F1F1F",
-  fontSize: "17px",
-  fontWeight: 700,
+  ...font.display.r24,
 });
 
 export const description = style({
   alignSelf: "stretch",
 
-  color: "#6E6E6E",
-  fontSize: "13px",
-  fontWeight: 400,
+  ...font.body.r14,
+  color: color.black[50],
 });

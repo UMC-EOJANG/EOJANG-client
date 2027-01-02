@@ -7,3 +7,4 @@ export { default as InfoGroup } from "./info-group/InfoGroup";
 export { default as ProgressBar } from "./progress-bar/ProgressBar";
 export { default as Chip } from "./chip/Chip";
 export { default as StatusBadge } from "./status-badge/StatusBadge";
+export { default as FeedbackState } from "./feedback-state/FeedbackState";

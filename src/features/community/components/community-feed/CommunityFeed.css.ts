@@ -7,3 +7,12 @@ export const writeButtonArea = style({
   right: "32px",
   bottom: "35px",
 });
+
+export const mascot = style({
+  width: "120px",
+  height: "120px",
+  flexShrink: 0,
+
+  borderRadius: "50%",
+  background: "#EDEDED",
+});
