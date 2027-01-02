@@ -4,7 +4,8 @@ import { style } from "@vanilla-extract/css";
 
 export const container = style({
   width: "100%",
-  height: "367px",
+  minHeight: "367px",
+  flex: 1,
 
   borderRadius: "10px",
   background: "#EDEDED",

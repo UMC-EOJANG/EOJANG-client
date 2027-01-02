@@ -1,27 +1,20 @@
 "use client";
 
-import * as styles from "./CategoryChip.css";
+import * as styles from "./Chip.css";
 
-interface CategoryChipProps {
+interface ChipProps {
   label: string;
   isSelected?: boolean;
-  as?: "button" | "span";
+  onClick?: () => void;
 }
 
-const CategoryChip = ({
-  label,
-  isSelected = false,
-  as = "button",
-}: CategoryChipProps) => {
-  if (as === "span") {
-    return <span className={styles.chip}>{label}</span>;
-  }
-
+const Chip = ({ label, isSelected = false, onClick }: ChipProps) => {
   return (
     <button
       type="button"
       aria-pressed={isSelected}
       className={isSelected ? styles.selected : styles.chip}
+      onClick={onClick}
       onFocus={(e) =>
         e.currentTarget.scrollIntoView({
           inline: "nearest",
@@ -34,4 +27,4 @@ const CategoryChip = ({
   );
 };
 
-export default CategoryChip;
+export default Chip;

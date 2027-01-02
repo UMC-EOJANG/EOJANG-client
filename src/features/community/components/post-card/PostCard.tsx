@@ -1,8 +1,8 @@
 import Link from "next/link";
 
+import { StatusBadge } from "@/components";
 import type { PostCategory } from "@/features/community/constants";
 
-import CategoryChip from "../category-chip/CategoryChip";
 import * as styles from "./PostCard.css";
 
 export interface PostCardProps {
@@ -33,7 +33,7 @@ const PostCard = ({
       {/* 게시글 콘텐츠 */}
       <div className={styles.postContent}>
         <div className={styles.textContent}>
-          <CategoryChip label={category} as="span" />
+          <StatusBadge label={category} />
           <p className={styles.title}>{title}</p>
           <p className={styles.content}>{content}</p>
         </div>

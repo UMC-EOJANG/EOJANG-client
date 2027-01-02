@@ -1,9 +1,5 @@
-import {
-  CategoryFilter,
-  EmptyPostList,
-  PostList,
-  WritePostButton,
-} from "@/features/community/components";
+import { Header } from "@/components";
+import { CommunityFeed } from "@/features/community/components";
 import type { PostCardProps } from "@/features/community/components/post-card/PostCard";
 
 import * as styles from "./page.css";
@@ -48,17 +44,14 @@ const posts: PostCardProps[] = [
 
 export default function CommunityPage() {
   return (
-    <main className={styles.container}>
-      {/* 카테고리 필터 */}
-      <CategoryFilter />
+    <>
+      {/* 헤더 */}
+      <Header title="커뮤니티" />
 
-      {/* 게시글 목록 */}
-      {posts.length > 0 ? <PostList posts={posts} /> : <EmptyPostList />}
-
-      {/* 글쓰기 버튼 */}
-      <div className={styles.writeButtonArea}>
-        <WritePostButton />
-      </div>
-    </main>
+      <main className={styles.container}>
+        {/* 커뮤니티 피드 */}
+        <CommunityFeed posts={posts} />
+      </main>
+    </>
   );
 }

@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { RightIcon } from "@/assets/icons";
-import { CollectionProgressBar } from "@/features/collection/components";
+import { ProgressBar } from "@/components";
 
 import AquariumPreview from "../aquarium-preview/AquariumPreview";
 import * as styles from "./AquariumCard.css";
@@ -27,10 +27,7 @@ const AquariumCard = ({ collectedCount, totalCount }: AquariumCardProps) => {
       <AquariumPreview />
 
       {/* 도감 수집 진행률 */}
-      <CollectionProgressBar
-        collectedCount={collectedCount}
-        totalCount={totalCount}
-      />
+      <ProgressBar value={collectedCount} max={totalCount} />
     </section>
   );
 };

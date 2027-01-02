@@ -1,16 +1,28 @@
-import { CATEGORY_FILTERS } from "@/features/community/constants";
+import { Chip } from "@/components";
+import {
+  CATEGORY_FILTERS,
+  type CategoryFilterValue,
+} from "@/features/community/constants";
 
-import CategoryChip from "../category-chip/CategoryChip";
 import * as styles from "./CategoryFilter.css";
 
-const CategoryFilter = () => {
+interface CategoryFilterProps {
+  selectedCategory: CategoryFilterValue;
+  onCategoryChange: (category: CategoryFilterValue) => void;
+}
+
+const CategoryFilter = ({
+  selectedCategory,
+  onCategoryChange,
+}: CategoryFilterProps) => {
   return (
     <div className={styles.container}>
       {CATEGORY_FILTERS.map((category) => (
-        <CategoryChip
+        <Chip
           key={category}
           label={category}
-          isSelected={category === "전체"}
+          isSelected={category === selectedCategory}
+          onClick={() => onCategoryChange(category)}
         />
       ))}
     </div>

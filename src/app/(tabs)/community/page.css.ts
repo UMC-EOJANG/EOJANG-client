@@ -9,9 +9,3 @@ export const container = style({
   flex: "1 0 0",
   position: "relative",
 });
-
-export const writeButtonArea = style({
-  position: "absolute",
-  right: "32px",
-  bottom: "35px",
-});

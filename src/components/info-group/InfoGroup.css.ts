@@ -4,11 +4,7 @@ import { style } from "@vanilla-extract/css";
 
 export const container = style({
   display: "flex",
-  padding: "10px 12px",
-  alignItems: "flex-start",
+  alignItems: "stretch",
   gap: "8px",
   alignSelf: "stretch",
-
-  borderRadius: "10px",
-  background: "#F5F5F5",
 });
