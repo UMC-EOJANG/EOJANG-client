@@ -1,11 +1,10 @@
 import Link from "next/link";
 
 import { BellIcon } from "@/assets/icons";
-import { InfoGroup } from "@/components";
-import { Header } from "@/components";
+import { Button, Header, InfoGroup } from "@/components";
 import { AquariumCard } from "@/features/aquarium/components";
 import { SpotConditionCard } from "@/features/spot-condition/components";
-import { ActiveTripCard, StartTripButton } from "@/features/trip/components";
+import { ActiveTripCard } from "@/features/trip/components";
 import { UserGreeting } from "@/features/user/components";
 
 import * as styles from "./page.css";
@@ -64,7 +63,9 @@ export default function HomePage() {
         )}
 
         {/* 출조 시작하기 버튼 */}
-        {!hasTripHistory && !isTripActive && <StartTripButton />}
+        {!hasTripHistory && !isTripActive && (
+          <Button href="/trip">출조 시작하기</Button>
+        )}
       </main>
     </>
   );
